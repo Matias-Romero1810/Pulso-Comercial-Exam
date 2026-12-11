@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pantalla 2 - Clientes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Barra de navegación superior entre pantallas -->
+    <header class="sheet-header">
+      <div class="sheet-info">
+        <strong>Pregunta 4. Pantalla 2</strong>
+        <span>Segmento del público objetivo: <strong>Clientes</strong></span>
+      </div>
+      <nav class="screen-switcher" aria-label="Cambiar de pantalla">
+        <a href="index.html">Pantalla 1: Empresas</a>
+        <a href="clientes.html" class="active">Pantalla 2: Clientes</a>
+        <a href="pulso-comercial.html">Pantalla 3: Pulso Comercial</a>
+      </nav>
+    </header>
+
+    <!-- Marco principal de la aplicación -->
+    <div class="app-frame">
+      <!-- Barra lateral (30% Negro / Oscuro) -->
+      <aside class="sidebar">
+        <div class="user-profile-section">
+          <div class="avatar-container">
+            <img 
+              src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&h=150&q=80" 
+              alt="Foto de perfil del cliente" 
+              class="profile-avatar"
+            />
+            <span class="online-indicator"></span>
+          </div>
+          <span class="user-role">Cliente / Usuario</span>
+        </div>
+
+        <nav class="nav-menu" aria-label="Navegación principal">
+          <a href="clientes.html" class="nav-item active">
+            <span class="nav-icon">⌂</span> Inicio
+          </a>
+          <a href="#calendario" class="nav-item">
+            <span class="nav-icon">📅</span> Calendario
+          </a>
+        </nav>
+
+        <nav class="nav-footer" aria-label="Configuración y cuenta">
+          <a href="#settings" class="nav-item">
+            <span class="nav-icon">⚙</span> Settings
+          </a>
+          <a href="#perfil" class="nav-item">
+            <span class="nav-icon">👤</span> Perfil
+          </a>
+        </nav>
+      </aside>
+
+      <!-- Panel de contenido (60% Blanco / Claro) -->
+      <main class="main-panel">
+        <div class="welcome-header">
+          <h1>Bienvenido <span class="placeholder-name">Nombre de Usuario</span></h1>
+        </div>
+
+        <form class="search-bar" role="search" onsubmit="event.preventDefault();">
+          <input type="search" placeholder="Buscar pedidos..." aria-label="Buscar pedidos" class="search-input" />
+          <button type="submit" class="search-button" aria-label="Buscar">
+            🔍
+          </button>
+        </form>
+
+        <section class="board-section">
+          <h2 class="section-title">Pedidos Realizados</h2>
+          <div class="column-card full-width">
+            <ul class="data-list spaced-list">
+              <li><span class="bullet">—</span> Nombre del Producto o Servicio</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Sección de Mensaje Importante (10% Rojo) -->
+        <section class="important-section" aria-live="polite">
+          <div class="urgent-tag">URGENTE</div>
+          <div class="urgent-card">
+            <span class="urgent-icon">⚠️</span>
+            <div class="urgent-content">
+              <p class="urgent-text">Necesita brindar sus datos para concretar la compra</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Botón flotante de chat -->
+        <button type="button" class="chat-fab" aria-label="Abrir mensajes y soporte">
+          💬
+        </button>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

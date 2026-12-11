@@ -1,0 +1,247 @@
+/* ==========================================
+   RESET Y CONFIGURACIÓN BASE
+   ========================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.5;
+  padding: 24px 16px;
+}
+
+.page-wrapper {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* ==========================================
+   CABECERA DE HOJA Y SELECTOR DE PANTALLAS
+   ========================================== */
+.sheet-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  background-color: #ffffff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  margin-bottom: 16px;
+  border: 1px solid #e2e8f0;
+}
+
+.sheet-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.88rem;
+}
+
+.sheet-info strong {
+  color: #0f172a;
+}
+
+.sheet-info span {
+  color: #64748b;
+}
+
+.screen-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.screen-switcher a {
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: #475569;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  transition: all 0.2s ease;
+}
+
+.screen-switcher a:hover {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+.screen-switcher a.active {
+  background-color: #0f172a; /* 30% Dark */
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+/* ==========================================
+   MARCO DE LA APLICACIÓN (Grid principal)
+   ========================================== */
+.app-frame {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 660px;
+  background-color: #ffffff; /* 60% White */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e2e8f0;
+}
+
+/* ==========================================
+   BARRA LATERAL - 30% NEGRO (Dark theme)
+   ========================================== */
+.sidebar {
+  background-color: #121212; /* Dominio 30% Negro */
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+  border-right: 1px solid #262626;
+}
+
+/* Foto de perfil en la parte superior izquierda */
+.user-profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 20px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #262626;
+}
+
+.avatar-container {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  margin-bottom: 10px;
+}
+
+.profile-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  display: block;
+}
+
+.online-indicator {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 14px;
+  height: 14px;
+  background-color: #22c55e;
+  border: 2px solid #121212;
+  border-radius: 50%;
+}
+
+.user-role {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #94a3b8;
+  letter-spacing: 0.5px;
+}
+
+/* Navegación lateral */
+.nav-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nav-footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-top: 1px solid #262626;
+  padding-top: 16px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.nav-item:hover {
+  background-color: #262626;
+  color: #ffffff;
+}
+
+.nav-item.active {
+  background-color: #262626;
+  color: #ffffff;
+  font-weight: 600;
+  border-left: 3px solid #ef4444; /* Detalle rojo */
+}
+
+.nav-icon {
+  font-size: 1.1rem;
+  width: 20px;
+  text-align: center;
+}
+
+/* ==========================================
+   PANEL PRINCIPAL - 60% BLANCO / CLARO
+   ========================================== */
+.main-panel {
+  position: relative;
+  background-color: #ffffff;
+  padding: 28px 36px 36px 36px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+/* Título de bienvenida */
+.welcome-header {
+  margin-bottom: 20px;
+}
+
+.welcome-header h1 {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.placeholder-name {
+  color: #475569;
+  border-bottom: 2px solid #94a3b8;
+  padding-bottom: 2px;
+  font-weight: 500;
+}
+
+/* Buscador */
+.search-bar {
+  display: flex;
+  max-width: 480px;
+  margin-bottom: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  padding: 10
